@@ -16,14 +16,11 @@ struct VideoListView: View {
                 NavigationLink(destination: VideoPlayerView(videoName: video.fileName)) {
                     Text(video.name)
                 }
-
-
             }
             .navigationTitle("Videos")
         }
     }
 }
-
 
 #Preview {
     VideoListView()

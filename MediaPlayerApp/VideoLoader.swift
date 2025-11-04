@@ -14,10 +14,17 @@ class VideoLoader: ObservableObject {
         if let bundlePath = Bundle.main.resourcePath {
             do {
                 let items = try fileManager.contentsOfDirectory(atPath: bundlePath)
+                
+                // Filter files that end with .mp4 or .m4v
                 let videoFiles = items.filter { $0.hasSuffix(".mp4") || $0.hasSuffix(".m4v") }
-                videos = videoFiles.map { Video(name: $0.replacingOccurrences(of: ".mp4", with: ""), fileName: $0) }
+                
+                // Store both name (without extension) and full filename (with extension)
+                videos = videoFiles.map { file in
+                    let nameWithoutExtension = (file as NSString).deletingPathExtension
+                    return Video(name: nameWithoutExtension, fileName: file)
+                }
             } catch {
-                print("Error loading videos: \(error)")
+                print("❌ Error loading videos: \(error)")
             }
         }
     }
