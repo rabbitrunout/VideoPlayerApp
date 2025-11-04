@@ -7,13 +7,26 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		80597FD92EBA3AD9001966D6 /* VideoPlayerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VideoPlayerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		80597FD92EBA3AD9001966D6 /* MediaPlayerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MediaPlayerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8089F21C2EBA4EA8005C6042 /* Exceptions for "MediaPlayerApp" folder in "MediaPlayerApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 80597FD82EBA3AD9001966D6 /* MediaPlayerApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		80597FDB2EBA3AD9001966D6 /* VideoPlayerApp */ = {
+		80597FDB2EBA3AD9001966D6 /* MediaPlayerApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = VideoPlayerApp;
+			exceptions = (
+				8089F21C2EBA4EA8005C6042 /* Exceptions for "MediaPlayerApp" folder in "MediaPlayerApp" target */,
+			);
+			path = MediaPlayerApp;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +45,7 @@
 		80597FD02EBA3AD9001966D6 = {
 			isa = PBXGroup;
 			children = (
-				80597FDB2EBA3AD9001966D6 /* VideoPlayerApp */,
+				80597FDB2EBA3AD9001966D6 /* MediaPlayerApp */,
 				80597FDA2EBA3AD9001966D6 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +53,7 @@
 		80597FDA2EBA3AD9001966D6 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				80597FD92EBA3AD9001966D6 /* VideoPlayerApp.app */,
+				80597FD92EBA3AD9001966D6 /* MediaPlayerApp.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		80597FD82EBA3AD9001966D6 /* VideoPlayerApp */ = {
+		80597FD82EBA3AD9001966D6 /* MediaPlayerApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 80597FE42EBA3ADB001966D6 /* Build configuration list for PBXNativeTarget "VideoPlayerApp" */;
+			buildConfigurationList = 80597FE42EBA3ADB001966D6 /* Build configuration list for PBXNativeTarget "MediaPlayerApp" */;
 			buildPhases = (
 				80597FD52EBA3AD9001966D6 /* Sources */,
 				80597FD62EBA3AD9001966D6 /* Frameworks */,
@@ -61,13 +74,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				80597FDB2EBA3AD9001966D6 /* VideoPlayerApp */,
+				80597FDB2EBA3AD9001966D6 /* MediaPlayerApp */,
 			);
-			name = VideoPlayerApp;
+			name = MediaPlayerApp;
 			packageProductDependencies = (
 			);
 			productName = VideoPlayerApp;
-			productReference = 80597FD92EBA3AD9001966D6 /* VideoPlayerApp.app */;
+			productReference = 80597FD92EBA3AD9001966D6 /* MediaPlayerApp.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 80597FD42EBA3AD9001966D6 /* Build configuration list for PBXProject "VideoPlayerApp" */;
+			buildConfigurationList = 80597FD42EBA3AD9001966D6 /* Build configuration list for PBXProject "MediaPlayerApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				80597FD82EBA3AD9001966D6 /* VideoPlayerApp */,
+				80597FD82EBA3AD9001966D6 /* MediaPlayerApp */,
 			);
 		};
 /* End PBXProject section */
@@ -253,6 +266,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MediaPlayerApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,6 +299,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MediaPlayerApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -309,7 +326,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		80597FD42EBA3AD9001966D6 /* Build configuration list for PBXProject "VideoPlayerApp" */ = {
+		80597FD42EBA3AD9001966D6 /* Build configuration list for PBXProject "MediaPlayerApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				80597FE22EBA3ADB001966D6 /* Debug */,
@@ -318,7 +335,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		80597FE42EBA3ADB001966D6 /* Build configuration list for PBXNativeTarget "VideoPlayerApp" */ = {
+		80597FE42EBA3ADB001966D6 /* Build configuration list for PBXNativeTarget "MediaPlayerApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				80597FE52EBA3ADB001966D6 /* Debug */,
